@@ -50,7 +50,7 @@ const FloatingChatbot = () => {
         ...prev,
         {
           sender: "system",
-          text: "Please wait for admin to join...",
+          text: "Connecting you to the virtual assistant… please wait.",
         },
       ]);
     };
@@ -87,7 +87,7 @@ const FloatingChatbot = () => {
         ...prev,
         {
           sender: "system",
-          text: "Chat with admin ended.",
+          text: "This chat session has ended. I’m here whenever you need help again.",
         },
       ]);
       setIsEscalated(false);
